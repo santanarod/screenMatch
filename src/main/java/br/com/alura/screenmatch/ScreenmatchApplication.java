@@ -24,6 +24,8 @@ public class ScreenmatchApplication implements CommandLineRunner {
 //		json = consumoApi.obterDados("https://coffee.alexflipnote.dev/random.json");
 //		System.out.println(json);
 		
+		//teste
+		
 		ConverteDados conversor = new ConverteDados();
 		DadoSerie dados = conversor.obterDados(json, DadoSerie.class);
 		System.out.println(dados);

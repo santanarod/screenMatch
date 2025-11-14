@@ -9,7 +9,6 @@ public class ConverteDados implements IConverteDados {
 
 	@Override
 	public <T> T obterDados(String json, Class<T> classe) {
-		// TODO Auto-generated method stub
 		try {
 			return mapper.readValue(json, classe);
 		} catch (JsonMappingException e) {
